@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Experiment artifacts
+outputs/
+logs/
+results/
+train_results/
+train_results_*/
+wandb/
+nohup.out
+*.log
+*.pkl
+*.jsonl
+
+# Benchmark assets that must be obtained separately
+*.qzl
+*.z[1-8]
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+*~
